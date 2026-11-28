@@ -10,7 +10,7 @@ on:
         default: false
   pull_request:
   push:
-    branches: [master]
+    branches: [master, 'feature/rc_*']
 
 jobs:
   build:
