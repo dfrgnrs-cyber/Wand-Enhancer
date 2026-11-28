@@ -39,6 +39,7 @@ jobs:
           } else {
             ./build.ps1 -Configuration Release
           }
+
       - name: Upload unsigned executable
         uses: actions/upload-artifact@v6
         with:
